@@ -1,0 +1,20 @@
+# 700.HK, one simulated day (Simudyne Pulse). 60 % train, 20 % validation, 20 % test.
+dataset: pulse
+
+env:
+  max_position: 20      # units, against a median of 146 at the best price
+  decision_every: 10    # book rows
+  latency: 1            # book rows between decision and fill
+  episode_steps: 200    # decisions, so 2,000 rows or about four minutes
+  deadband: 0.2
+
+scenarios:
+  free: {cross_spread: false}
+  spread: {}
+  spread_fees: {fees: hkex_2025}
+
+training:
+  seeds: 5
+  timesteps: 40000
+  eval_every: 4000
+  switch: [free, spread_fees]   # extra runs: learn to trade for free, then turn costs on

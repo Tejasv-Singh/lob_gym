@@ -1,0 +1,626 @@
+{
+ "pulse": {
+  "data": "700.HK (Pulse simulation)",
+  "economics": {
+   "spread_bps": 8.9514,
+   "fees_bps": 22.54,
+   "round_trip_bps": 31.4914,
+   "moves": [
+    {
+     "horizon": 1,
+     "move_bps": 0.1008,
+     "hit_rate": 156.6318
+    },
+    {
+     "horizon": 2,
+     "move_bps": 0.1615,
+     "hit_rate": 98.0043
+    },
+    {
+     "horizon": 5,
+     "move_bps": 0.2951,
+     "hit_rate": 53.8574
+    },
+    {
+     "horizon": 10,
+     "move_bps": 0.4557,
+     "hit_rate": 35.0559
+    },
+    {
+     "horizon": 20,
+     "move_bps": 0.6902,
+     "hit_rate": 23.3145
+    },
+    {
+     "horizon": 50,
+     "move_bps": 1.1785,
+     "hit_rate": 13.8612
+    },
+    {
+     "horizon": 100,
+     "move_bps": 1.7614,
+     "hit_rate": 9.4391
+    },
+    {
+     "horizon": 200,
+     "move_bps": 2.6873,
+     "hit_rate": 6.3592
+    },
+    {
+     "horizon": 500,
+     "move_bps": 4.9728,
+     "hit_rate": 3.6664
+    },
+    {
+     "horizon": 1000,
+     "move_bps": 7.5294,
+     "hit_rate": 2.5912
+    },
+    {
+     "horizon": 2000,
+     "move_bps": 11.1929,
+     "hit_rate": 1.9068
+    },
+    {
+     "horizon": 5000,
+     "move_bps": 21.4365,
+     "hit_rate": 1.2345
+    }
+   ],
+   "signals": [
+    {
+     "horizon": 1,
+     "correlation": 0.0761,
+     "edge_bps": 0.1678,
+     "edge_all_bps": 0.0373
+    },
+    {
+     "horizon": 2,
+     "correlation": 0.1067,
+     "edge_bps": 0.2824,
+     "edge_all_bps": 0.0648
+    },
+    {
+     "horizon": 5,
+     "correlation": 0.1712,
+     "edge_bps": 0.6551,
+     "edge_all_bps": 0.1556
+    },
+    {
+     "horizon": 10,
+     "correlation": 0.2158,
+     "edge_bps": 1.0123,
+     "edge_all_bps": 0.2681
+    },
+    {
+     "horizon": 20,
+     "correlation": 0.2396,
+     "edge_bps": 1.29,
+     "edge_all_bps": 0.4
+    },
+    {
+     "horizon": 50,
+     "correlation": 0.2612,
+     "edge_bps": 2.0135,
+     "edge_all_bps": 0.6852
+    },
+    {
+     "horizon": 100,
+     "correlation": 0.2667,
+     "edge_bps": 2.7177,
+     "edge_all_bps": 0.9017
+    },
+    {
+     "horizon": 200,
+     "correlation": 0.2265,
+     "edge_bps": 2.703,
+     "edge_all_bps": 1.1944
+    },
+    {
+     "horizon": 500,
+     "correlation": 0.1789,
+     "edge_bps": 2.4879,
+     "edge_all_bps": 1.5848
+    },
+    {
+     "horizon": 1000,
+     "correlation": 0.2219,
+     "edge_bps": 4.6438,
+     "edge_all_bps": 2.6437
+    }
+   ]
+  },
+  "test": {
+   "free": {
+    "Do nothing": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 15
+    },
+    "Imbalance rule": {
+     "net": 11.4579,
+     "gross": 11.4579,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 12.0,
+     "net_se": 5.6867,
+     "episodes": 15
+    },
+    "SAC agent": {
+     "net": 41.9444,
+     "gross": 41.9444,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 80.4933,
+     "net_se": 7.2909,
+     "episodes": 15,
+     "net_by_seed": [
+      38.142,
+      38.2592,
+      45.0758,
+      47.0794,
+      41.1656
+     ],
+     "trades_by_seed": [
+      74.8,
+      100.6,
+      67.3333,
+      69.2667,
+      90.4667
+     ]
+    },
+    "Perfect foresight": {
+     "net": 104.6368,
+     "gross": 104.6368,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 20.3333,
+     "net_se": 13.892,
+     "episodes": 15
+    }
+   },
+   "spread": {
+    "Do nothing": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 15
+    },
+    "Imbalance rule": {
+     "net": -62.8461,
+     "gross": 11.4579,
+     "spread": 74.304,
+     "fees": 0.0,
+     "trades": 12.0,
+     "net_se": 10.9749,
+     "episodes": 15
+    },
+    "SAC agent": {
+     "net": -0.8553,
+     "gross": 0.3213,
+     "spread": 1.1766,
+     "fees": 0.0,
+     "trades": 0.7733,
+     "net_se": 0.3189,
+     "episodes": 15,
+     "net_by_seed": [
+      0.0,
+      -2.0668,
+      -0.218,
+      -0.7895,
+      -1.2025
+     ],
+     "trades_by_seed": [
+      0.0,
+      2.0,
+      0.2,
+      0.5333,
+      1.1333
+     ]
+    },
+    "Perfect foresight": {
+     "net": 12.5465,
+     "gross": 25.9049,
+     "spread": 13.3584,
+     "fees": 0.0,
+     "trades": 2.6667,
+     "net_se": 2.6331,
+     "episodes": 15
+    }
+   },
+   "spread_fees": {
+    "Do nothing": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 15
+    },
+    "Imbalance rule": {
+     "net": -198.1742,
+     "gross": 11.4579,
+     "spread": 74.304,
+     "fees": 135.3281,
+     "trades": 12.0,
+     "net_se": 33.6397,
+     "episodes": 15
+    },
+    "SAC agent": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 15,
+     "net_by_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "trades_by_seed": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    "Perfect foresight": {
+     "net": 0.4046,
+     "gross": 6.5583,
+     "spread": 1.6396,
+     "fees": 4.5142,
+     "trades": 0.4,
+     "net_se": 0.2164,
+     "episodes": 15
+    }
+   }
+  },
+  "switch": {
+   "Trained for free": {
+    "net": -911.8888,
+    "gross": 41.9444,
+    "spread": 339.0075,
+    "fees": 614.8258,
+    "trades": 80.4933,
+    "net_se": 51.7963,
+    "episodes": 15,
+    "net_by_seed": [
+     -789.8548,
+     -1203.7437,
+     -765.6266,
+     -821.404,
+     -978.8149
+    ],
+    "trades_by_seed": [
+     74.8,
+     100.6,
+     67.3333,
+     69.2667,
+     90.4667
+    ]
+   },
+   "Trained for free, then with costs": {
+    "net": -0.9955,
+    "gross": 0.1095,
+    "spread": 0.3221,
+    "fees": 0.7829,
+    "trades": 0.24,
+    "net_se": 0.5862,
+    "episodes": 15,
+    "net_by_seed": [
+     -0.692,
+     0.0,
+     0.0,
+     -3.8744,
+     -0.4109
+    ],
+    "trades_by_seed": [
+     0.2,
+     0.0,
+     0.0,
+     0.8667,
+     0.1333
+    ]
+   }
+  }
+ },
+ "fi2010": {
+  "data": "FI-2010 (Nasdaq Helsinki)",
+  "economics": {
+   "spread_bps": 16.3079,
+   "fees_bps": 0,
+   "round_trip_bps": 16.3079,
+   "moves": [
+    {
+     "horizon": 1,
+     "move_bps": 0.8248,
+     "hit_rate": 10.3858
+    },
+    {
+     "horizon": 2,
+     "move_bps": 1.3577,
+     "hit_rate": 6.5058
+    },
+    {
+     "horizon": 5,
+     "move_bps": 2.5339,
+     "hit_rate": 3.718
+    },
+    {
+     "horizon": 10,
+     "move_bps": 4.0318,
+     "hit_rate": 2.5224
+    },
+    {
+     "horizon": 20,
+     "move_bps": 6.4177,
+     "hit_rate": 1.7705
+    },
+    {
+     "horizon": 50,
+     "move_bps": 11.3968,
+     "hit_rate": 1.2155
+    },
+    {
+     "horizon": 100,
+     "move_bps": 16.3345,
+     "hit_rate": 0.9992
+    },
+    {
+     "horizon": 200,
+     "move_bps": 22.2131,
+     "hit_rate": 0.8671
+    },
+    {
+     "horizon": 500,
+     "move_bps": 32.6495,
+     "hit_rate": 0.7497
+    },
+    {
+     "horizon": 1000,
+     "move_bps": 45.2219,
+     "hit_rate": 0.6803
+    },
+    {
+     "horizon": 2000,
+     "move_bps": 62.4612,
+     "hit_rate": 0.6305
+    },
+    {
+     "horizon": 5000,
+     "move_bps": 92.5072,
+     "hit_rate": 0.5881
+    }
+   ],
+   "signals": [
+    {
+     "horizon": 1,
+     "correlation": 0.1094,
+     "edge_bps": 0.4269,
+     "edge_all_bps": 0.166
+    },
+    {
+     "horizon": 2,
+     "correlation": 0.1482,
+     "edge_bps": 0.7706,
+     "edge_all_bps": 0.3033
+    },
+    {
+     "horizon": 5,
+     "correlation": 0.2014,
+     "edge_bps": 1.561,
+     "edge_all_bps": 0.6123
+    },
+    {
+     "horizon": 10,
+     "correlation": 0.2287,
+     "edge_bps": 2.5123,
+     "edge_all_bps": 0.9855
+    },
+    {
+     "horizon": 20,
+     "correlation": 0.2207,
+     "edge_bps": 3.316,
+     "edge_all_bps": 1.3916
+    },
+    {
+     "horizon": 50,
+     "correlation": 0.1667,
+     "edge_bps": 3.6977,
+     "edge_all_bps": 1.7667
+    },
+    {
+     "horizon": 100,
+     "correlation": 0.1146,
+     "edge_bps": 3.963,
+     "edge_all_bps": 1.5326
+    },
+    {
+     "horizon": 200,
+     "correlation": 0.0459,
+     "edge_bps": 0.6607,
+     "edge_all_bps": 0.7278
+    },
+    {
+     "horizon": 500,
+     "correlation": -0.0021,
+     "edge_bps": -6.3945,
+     "edge_all_bps": -0.3134
+    },
+    {
+     "horizon": 1000,
+     "correlation": -0.0062,
+     "edge_bps": -12.0215,
+     "edge_all_bps": -1.259
+    }
+   ]
+  },
+  "test": {
+   "free": {
+    "Do nothing": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 132
+    },
+    "Imbalance rule": {
+     "net": 38.7701,
+     "gross": 38.7701,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 32.7121,
+     "net_se": 2.9924,
+     "episodes": 132
+    },
+    "SAC agent": {
+     "net": 87.6369,
+     "gross": 87.6369,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 55.1712,
+     "net_se": 4.8251,
+     "episodes": 132,
+     "net_by_seed": [
+      86.3845,
+      87.0476,
+      88.7828,
+      88.0565,
+      87.9133
+     ],
+     "trades_by_seed": [
+      55.4167,
+      58.2576,
+      53.8864,
+      54.2576,
+      54.0379
+     ]
+    },
+    "Perfect foresight": {
+     "net": 310.9603,
+     "gross": 310.9603,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 37.6136,
+     "net_se": 13.6817,
+     "episodes": 132
+    }
+   },
+   "spread": {
+    "Do nothing": {
+     "net": 0.0,
+     "gross": 0.0,
+     "spread": 0.0,
+     "fees": 0.0,
+     "trades": 0.0,
+     "net_se": 0.0,
+     "episodes": 132
+    },
+    "Imbalance rule": {
+     "net": -243.4871,
+     "gross": 38.7701,
+     "spread": 282.2573,
+     "fees": 0.0,
+     "trades": 32.7121,
+     "net_se": 11.3988,
+     "episodes": 132
+    },
+    "SAC agent": {
+     "net": -3.6617,
+     "gross": 0.8822,
+     "spread": 4.5439,
+     "fees": 0.0,
+     "trades": 2.8879,
+     "net_se": 1.1829,
+     "episodes": 132,
+     "net_by_seed": [
+      -3.7376,
+      -6.4925,
+      -2.2589,
+      -5.3385,
+      -0.4811
+     ],
+     "trades_by_seed": [
+      2.6667,
+      3.2197,
+      2.553,
+      3.7348,
+      2.2652
+     ]
+    },
+    "Perfect foresight": {
+     "net": 123.6681,
+     "gross": 201.7349,
+     "spread": 78.0668,
+     "fees": 0.0,
+     "trades": 8.3636,
+     "net_se": 6.8433,
+     "episodes": 132
+    }
+   }
+  },
+  "switch": {
+   "Trained for free": {
+    "net": -411.9296,
+    "gross": 87.6369,
+    "spread": 499.5665,
+    "fees": 0.0,
+    "trades": 55.1712,
+    "net_se": 12.5853,
+    "episodes": 132,
+    "net_by_seed": [
+     -417.8912,
+     -411.5384,
+     -431.7209,
+     -400.5844,
+     -397.9131
+    ],
+    "trades_by_seed": [
+     55.4167,
+     58.2576,
+     53.8864,
+     54.2576,
+     54.0379
+    ]
+   },
+   "Trained for free, then with costs": {
+    "net": -7.4711,
+    "gross": 4.258,
+    "spread": 11.729,
+    "fees": 0.0,
+    "trades": 6.0,
+    "net_se": 1.8422,
+    "episodes": 132,
+    "net_by_seed": [
+     -5.6867,
+     -4.0999,
+     -5.1555,
+     -7.2039,
+     -15.2093
+    ],
+    "trades_by_seed": [
+     5.2727,
+     4.0303,
+     4.4394,
+     8.8106,
+     7.447
+    ]
+   }
+  }
+ }
+}

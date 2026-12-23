@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lob-gym"
+version = "2.0.0"
+description = "A Gymnasium environment for trading inside a limit order book, with honest costs"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Tejasv Singh Hada", email = "tejasvhada1@gmail.com" }]
+dependencies = [
+    "gymnasium>=1.0",
+    "matplotlib>=3.8",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "pyarrow>=14",
+    "pyyaml>=6",
+]
+
+[project.optional-dependencies]
+train = ["stable-baselines3>=2.4", "torch>=2.2"]
+pulse = ["polars", "simudyne-pulse"]
+dev = ["pytest>=8", "ruff>=0.9"]
+
+[project.scripts]
+lob-gym = "lob_gym.__main__:main"
+
+[project.urls]
+Repository = "https://github.com/Tejasv-Singh/lob_gym"
+
+[tool.setuptools]
+packages = ["lob_gym"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "NPY", "RUF"]
+ignore = ["RUF002"]

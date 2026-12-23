@@ -1,0 +1,21 @@
+# FI-2010: five Helsinki stocks, ten real trading days in June 2010.
+# Six days train, one validation, three test.
+dataset: fi2010
+
+env:
+  max_position: 100     # shares, against a median of 300-1,300 at the best price
+  decision_every: 10    # book rows, each one ten order book events apart
+  latency: 1
+  episode_steps: 100    # decisions, so 1,000 rows
+  deadband: 0.2
+
+# No fee scenario: member fees for 2010 are not public, and the spread is enough.
+scenarios:
+  free: {cross_spread: false}
+  spread: {}
+
+training:
+  seeds: 5
+  timesteps: 40000
+  eval_every: 4000
+  switch: [free, spread]   # extra runs: learn to trade for free, then turn costs on
